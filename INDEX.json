@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "prs-pure-rsi-genesis-2026-11-29",
+  "seal": "OMEGA-000000947",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T16:52:14Z",
+  "sealed_merkle_root": "c0ebb3101b4b9f3961a0a1fdeccfac4daed04d65bf0057d693b3f8afd9e2516d",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

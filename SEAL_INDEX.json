@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "prs-pure-rsi-genesis-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/",
+   "decision_id": "fd_48a2e16513f44d0eae04d184",
+   "ip_flagged": 0,
+   "merkle_root": "c0ebb3101b4b9f3961a0a1fdeccfac4daed04d65bf0057d693b3f8afd9e2516d",
+   "seal_label": "OMEGA-000000947",
+   "seal_number": 947,
+   "sealed_at": "2026-11-29T16:52:14Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_prs_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
